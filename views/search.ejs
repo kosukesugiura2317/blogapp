@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>検索結果：「<%= keyword %>」</h1>
+
+    <a href="/">← メインページへ戻る</a>
+    <hr>
+
+    <% blogs.forEach(b => { %>
+      <h2><%= b.title %></h2>
+      <p><%= b.date %></p>
+      <p><%= b.content %></p>
+      <hr>
+    <% }) %>
+  </body>
+</html>
